@@ -12,7 +12,7 @@
     <EmbeddedResource Include="..\HelloWorld.FormsApp\**\*.resx" Exclude="..\HelloWorld.FormsApp\bin\**\*;..\HelloWorld.FormsApp\obj\**\*" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="log4net" Version="3.4.0" />
+    <PackageReference Include="log4net" Version="3.6.0" />
     <PackageReference Include="protobuf-net" Version="3.4.21" />
   </ItemGroup>
   <ItemGroup>
